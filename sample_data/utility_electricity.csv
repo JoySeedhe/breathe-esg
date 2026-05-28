@@ -1,0 +1,13 @@
+Account Number,Meter Number,Service Address,Billing Period Start,Billing Period End,Usage (kWh),Demand (kW),Total Charges ($),Rate Code,Read Type
+ACC-7721,MTR-001,"450 Industrial Blvd, Houston TX 77001",01/15/2024,02/14/2024,42500,185,5312.50,GSS-1,Actual
+ACC-7721,MTR-001,"450 Industrial Blvd, Houston TX 77001",02/15/2024,03/14/2024,38900,172,4862.50,GSS-1,Actual
+ACC-7721,MTR-001,"450 Industrial Blvd, Houston TX 77001",03/15/2024,04/14/2024,41200,180,5150.00,GSS-1,Actual
+ACC-7721,MTR-002,"450 Industrial Blvd, Houston TX 77001",01/15/2024,02/14/2024,8200,45,1025.00,GSS-1,Actual
+ACC-7721,MTR-002,"450 Industrial Blvd, Houston TX 77001",02/15/2024,03/14/2024,7800,42,975.00,GSS-1,Estimated
+ACC-7721,MTR-002,"450 Industrial Blvd, Houston TX 77001",03/15/2024,04/14/2024,8500,48,1062.50,GSS-1,Actual
+ACC-3390,MTR-010,"12 Logistics Park, Wroclaw 50-001",,03/01/2024,15500,,2325.00,C11,Actual
+ACC-3390,MTR-010,"12 Logistics Park, Wroclaw 50-001",03/01/2024,04/01/2024,14200,,2130.00,C11,Actual
+ACC-9915,MTR-020,"88 Hafenstrasse, Hamburg 20457",01/01/2024,01/31/2024,95000,420,14250.00,IND-HV,Actual
+ACC-9915,MTR-020,"88 Hafenstrasse, Hamburg 20457",02/01/2024,02/29/2024,91000,410,13650.00,IND-HV,Actual
+ACC-9915,MTR-020,"88 Hafenstrasse, Hamburg 20457",03/01/2024,03/31/2024,97500,435,14625.00,IND-HV,Actual
+ACC-9915,MTR-021,"88 Hafenstrasse, Hamburg 20457",01/01/2024,01/31/2024,12000,55,1800.00,IND-LV,Actual

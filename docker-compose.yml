@@ -1,0 +1,37 @@
+# file: docker-compose.yml
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: breathe_esg
+      POSTGRES_USER: breathe
+      POSTGRES_PASSWORD: breathe_local
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgres://breathe:breathe_local@db:5432/breathe_esg
+      SECRET_KEY: local-dev-secret-change-me
+      DEBUG: "0"
+      ALLOWED_HOSTS: "*"
+    depends_on:
+      - db
+    # Run migrations + seed on startup, then start gunicorn
+    command: >
+      sh -c "
+        python manage.py migrate --noinput &&
+        python manage.py seed_client &&
+        python manage.py seed_sample_data &&
+        gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3
+      "
+
+volumes:
+  pgdata:
