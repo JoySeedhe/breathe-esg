@@ -144,7 +144,7 @@ export default function Login({ onLogin }) {
 
             <Divider sx={{ my: 3 }} />
             <Typography variant="caption" color="text.secondary" display="block" textAlign="center">
-              Breathe ESG · Analyst Dashboard · 2024
+              Breathe ESG · Analyst Dashboard · 2026
             </Typography>
           </CardContent>
         </Card>
